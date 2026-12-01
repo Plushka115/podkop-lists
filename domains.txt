@@ -86,3 +86,4 @@ huggingface.co
 vpn.maximkatz.com
 www.icloud.com
 www.backblaze.com
+secure.backblaze.com
